@@ -2,12 +2,13 @@ import { FiExternalLink, FiGithub } from "react-icons/fi";
 import Reveal from "./Reveal";
 import SectionHead from "./SectionHead";
 import { projects } from "../data/projects";
-const tints = ["from-violet-200 to-fuchsia-100", "from-amber-200 to-orange-100", "from-sky-200 to-indigo-100", "from-emerald-200 to-teal-100"];
+const tints = ["from-violet-200 to-fuchsia-100", "from-amber-200 to-orange-100", "from-sky-200 to-indigo-100", "from-emerald-200 to-teal-100", "bg-pink-100 text-pink-700"];
 const tagTints = [
   "bg-violet-100 text-violet-700",
   "bg-amber-100 text-amber-800", 
   "bg-sky-100 text-sky-700", 
-  "bg-emerald-100 text-emerald-700"];
+  "bg-emerald-100 text-emerald-700",
+  "bg-pink-100 text-pink-700"];
 export default function Projects() {
   return (
     <section id="projects" className="mx-auto max-w-6xl px-5 py-20">
@@ -28,7 +29,7 @@ export default function Projects() {
                 <ul className="mt-4 flex flex-wrap gap-2">{p.tags.map((t) => ( 
                   <li
                    key={t}
-                   className={`rounded-full px-3 py-1 text-xs font-semibold ${tagTints[i % 4]}`}>
+                   className={`rounded-full px-3 py-1 text-xs font-semibold ${tagTints[i % 5]}`}>
                     {t}
                     </li>))}
                     </ul>

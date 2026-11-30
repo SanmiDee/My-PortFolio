@@ -32,4 +32,12 @@ export const projects = [
     description:
       "A full-stack management dashboard app for a luxury cabin hotel, covering bookings, cabins, and guests.",
   },
+  {
+    title: "The Time hall",
+    url: "https://the-time-hall.vercel.app/",
+    github: "",
+    tags: ["HTML", "Tailwind CSS", "React"],
+    description:
+      "A responsive e-commerce website for ChronoElite, a luxury watch store. It includes a browsable catalogue, a cart with quality controls, and a contact form with custom components. Product data is stored locally, so it's a front-end showcase",
+  },
 ];
